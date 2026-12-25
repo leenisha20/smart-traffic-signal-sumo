@@ -1,0 +1,32 @@
+# Smart Traffic Signal Control in SUMO
+Comparing fixed-time, vehicle-actuated and max-pressure signal control on a four-way intersection.
+Based on a literature survey of smart traffic signal control.
+
+## Questions
+- Does a traffic-responsive controller reduce waiting time compared with a fixed-time signal?
+- Does it do so without leaving one direction waiting too long?
+
+## Metrics
+- average waiting time
+- longest waiting time
+- queue length
+- vehicles completed (throughput)
+
+## Plan
+| Step | Content |
+|---|---|
+| 1 | Repository setup |
+| 2 | Four-way intersection with a fixed-time signal |
+| 3 | Light, heavy and uneven traffic |
+| 4 | Metrics script |
+| 5 | Fixed-time baseline results |
+| 6 | Vehicle-actuated controller |
+| 7 | Max-pressure controller |
+| 8 | Comparison and plots |
+| 9 | Optional: reinforcement learning, then Verilog |
+
+## Folders
+- sumo/    : network, routes and configuration
+- python/  : controllers and analysis
+- results/ : tables and plots
+- docs/    : notes on the maths
