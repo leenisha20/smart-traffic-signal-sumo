@@ -1,0 +1,11 @@
+<routes>
+  <vType id="car" length="4.5" width="1.8" accel="2.6" decel="4.5" sigma="0.5"/>
+  <route id="NS" edges="N2C C2S"/>
+  <route id="SN" edges="S2C C2N"/>
+  <route id="EW" edges="E2C C2W"/>
+  <route id="WE" edges="W2C C2E"/>
+  <flow id="fNS" type="car" route="NS" begin="0" end="600" vehsPerHour="400"/>
+  <flow id="fSN" type="car" route="SN" begin="0" end="600" vehsPerHour="400"/>
+  <flow id="fEW" type="car" route="EW" begin="0" end="600" vehsPerHour="400"/>
+  <flow id="fWE" type="car" route="WE" begin="0" end="600" vehsPerHour="400"/>
+</routes>
