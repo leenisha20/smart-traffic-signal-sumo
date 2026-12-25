@@ -1,0 +1,77 @@
+{
+  "controller": "fixed",
+  "scenario": "heavy",
+  "seeds": 5,
+  "mean": {
+    "avg_wait": 16.05513784461153,
+    "max_wait": 77.2,
+    "avg_wait_NS": 13.000289017341041,
+    "avg_wait_EW": 20.24118811881188,
+    "avg_queue": 10.468333333333334,
+    "max_queue": 20.8,
+    "completed": 1197,
+    "unfinished": 0
+  },
+  "std": {
+    "avg_wait": 0.15759608944624032,
+    "max_wait": 1.4832396974191326,
+    "avg_wait_NS": 0.21953288080898029,
+    "avg_wait_EW": 0.40902091392571244,
+    "avg_queue": 0.09755419513098548,
+    "max_queue": 0.4472135954999579,
+    "completed": 0.0,
+    "unfinished": 0.0
+  },
+  "runs": [
+    {
+      "avg_wait": 16.22472848788638,
+      "max_wait": 77,
+      "avg_wait_NS": 13.32514450867052,
+      "avg_wait_EW": 20.198019801980198,
+      "avg_queue": 10.565,
+      "max_queue": 21,
+      "completed": 1197,
+      "unfinished": 0
+    },
+    {
+      "avg_wait": 15.913951545530493,
+      "max_wait": 79,
+      "avg_wait_NS": 12.848265895953757,
+      "avg_wait_EW": 20.114851485148513,
+      "avg_queue": 10.392777777777777,
+      "max_queue": 20,
+      "completed": 1197,
+      "unfinished": 0
+    },
+    {
+      "avg_wait": 15.869674185463658,
+      "max_wait": 75,
+      "avg_wait_NS": 13.046242774566474,
+      "avg_wait_EW": 19.73861386138614,
+      "avg_queue": 10.346666666666666,
+      "max_queue": 21,
+      "completed": 1197,
+      "unfinished": 0
+    },
+    {
+      "avg_wait": 16.08939014202172,
+      "max_wait": 77,
+      "avg_wait_NS": 13.028901734104046,
+      "avg_wait_EW": 20.283168316831684,
+      "avg_queue": 10.47888888888889,
+      "max_queue": 21,
+      "completed": 1197,
+      "unfinished": 0
+    },
+    {
+      "avg_wait": 16.17794486215539,
+      "max_wait": 78,
+      "avg_wait_NS": 12.752890173410405,
+      "avg_wait_EW": 20.871287128712872,
+      "avg_queue": 10.558333333333334,
+      "max_queue": 21,
+      "completed": 1197,
+      "unfinished": 0
+    }
+  ]
+}

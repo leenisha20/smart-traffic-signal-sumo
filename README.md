@@ -44,3 +44,9 @@ Vehicles arrive for 30 minutes. The arrival list is generated once with a fixed 
 | light | 200 veh/h | 200 veh/h | easy traffic |
 | heavy | 700 veh/h | 525 veh/h | close to fixed-time capacity |
 | uneven | 150 veh/h | 600 veh/h | busy East-West, quiet North-South |
+
+## Results
+All numbers are in [results/summary.md](results/summary.md).
+
+    python python/run_experiment.py fixed
+    python python/summarise.py
