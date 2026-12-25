@@ -3,3 +3,4 @@ __pycache__/
 *.log
 *.out
 results/*.xml
+results/_frames/

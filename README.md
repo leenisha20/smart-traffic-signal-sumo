@@ -30,3 +30,8 @@ Based on a literature survey of smart traffic signal control.
 - python/  : controllers and analysis
 - results/ : tables and plots
 - docs/    : notes on the maths
+
+## Fixed-time signal demo
+Four-way intersection with an 80 s cycle: North-South 40 s green, East-West 30 s green, 3 s yellow and 2 s all-red after each. Shown at 10x speed.
+
+![Fixed-time signal](results/fixed_time.gif)
