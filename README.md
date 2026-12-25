@@ -35,3 +35,12 @@ Based on a literature survey of smart traffic signal control.
 Four-way intersection with an 80 s cycle: North-South 40 s green, East-West 30 s green, 3 s yellow and 2 s all-red after each. Shown at 10x speed.
 
 ![Fixed-time signal](results/fixed_time.gif)
+
+## Traffic scenarios
+Vehicles arrive for 30 minutes. The arrival list is generated once with a fixed seed, so every controller sees identical traffic.
+
+| Scenario | North and South | East and West | Purpose |
+|---|---|---|---|
+| light | 200 veh/h | 200 veh/h | easy traffic |
+| heavy | 700 veh/h | 525 veh/h | close to fixed-time capacity |
+| uneven | 150 veh/h | 600 veh/h | busy East-West, quiet North-South |
